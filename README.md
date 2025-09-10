@@ -1,16 +1,16 @@
-# 🚀 Redis-Based Rate Limiter
+# Redis-Based Rate Limiter
 
 A high-performance, Redis-based Rate Limiter middleware implementing the **Fixed Window algorithm** for Node.js applications. Designed to handle **500+ requests per second** with consistent and reliable rate limiting to prevent API abuse.
 
-##  Features
+## Features
 
-- **🔥 High Performance**: Handles 500+ requests per second
-- **🪟 Fixed Window Algorithm**: Fair API usage enforcement with time windows
-- **📊 Redis Backend**: Distributed rate limiting with Redis for scalability
-- **🛡️ Multiple Rate Limiting Policies**: Default (100/min), API (500/min), Strict (10/min)
-- **📈 Real-time Metrics**: Built-in monitoring and analytics
+- **High Performance**: Handles 500+ requests per second
+- **Fixed Window Algorithm**: Fair API usage enforcement with time windows
+- **Redis Backend**: Distributed rate limiting with Redis for scalability
+- **Multiple Rate Limiting Policies**: Default (100/min), API (500/min), Strict (10/min)
+- **Real-time Metrics**: Built-in monitoring and analytics
 
-## 📋 Quick Start
+## Quick Start
 
 ```bash
 # Install dependencies
@@ -32,7 +32,7 @@ npm run test
 npm run demo
 ```
 
-## 🏗️ Architecture
+## Architecture
 
 ### Fixed Window Algorithm
 - **Time Windows**: 60-second fixed intervals
@@ -47,7 +47,7 @@ npm run demo
 | **API** | 60s | **500** | High-throughput APIs |
 | **Strict** | 60s | 10 | Authentication |
 
-## 📊 API Endpoints
+## API Endpoints
 
 - `GET /ping` - Basic endpoint with default rate limiting
 - `GET /api/users` - High throughput API (500 req/min)
@@ -55,7 +55,7 @@ npm run demo
 - `GET /metrics` - Real-time performance metrics
 - `GET /health` - Server health check
 
-## 🔧 Technical Implementation
+## Technical Implementation
 
 - **Redis Integration**: ioredis with connection pooling
 - **Atomic Operations**: Pipeline operations for consistency
