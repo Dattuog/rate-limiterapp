@@ -1,13 +1,16 @@
 {
   "name": "redis-rate-limiter",
   "version": "2.0.0",
-  "description": "A high-performance Redis-based Rate Limiter middleware with Fixed Window algorithm for Node.js applications",
-  "main": "index.js",
+  "description": "A distributed Redis-backed multi-algorithm rate limiter for Express",
+  "main": "src/server.js",
   "scripts": {
-    "start": "node index.js",
-    "dev": "nodemon index.js",
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
     "demo": "node demo.js",
-    "test": "node tests/load-test.js"
+    "test": "node --test test/unit/*.test.js",
+    "test:unit": "node --test test/unit/*.test.js",
+    "test:integration": "node --test test/integration/*.test.js",
+    "test:load": "node test/load/load-test.js"
   },
   "keywords": [
     "rate-limiter",
@@ -17,18 +20,20 @@
     "api",
     "throttling",
     "fixed-window",
-    "high-performance"
+    "sliding-window",
+    "token-bucket"
   ],
   "author": "Your Name",
   "license": "MIT",
   "engines": {
-    "node": ">=14.0.0"
+    "node": ">=18.0.0"
   },
   "dependencies": {
     "express": "^4.18.2",
     "ioredis": "^5.3.2"
   },
   "devDependencies": {
+    "autocannon": "^8.0.0",
     "nodemon": "^3.0.1"
   }
 }

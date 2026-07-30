@@ -40,3 +40,6 @@ coverage/
 
 # Redis dump
 dump.rdb
+
+# Local implementation brief
+codexbuild.md
